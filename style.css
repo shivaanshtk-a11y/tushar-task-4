@@ -1,0 +1,42 @@
+/* Body background color */
+body {
+    background-color: #3888b6;
+}
+
+/* Style for all elements with class='head' - dark blue text */
+.head {
+    color: darkblue;
+}
+
+/* Second heading with id="bglime" - background color lime */
+#bglime {
+    background-color: lime;
+}
+
+/* Red text for "head" in second heading */
+#bglime .head-text {
+    color: red;
+}
+
+/* Paragraphs - white text (only using p tag) */
+p {
+    color: white;
+}
+
+/* Second paragraph with id='para' - green text override */
+#para {
+    color: green;
+}
+
+/* Word "paragraph" in second paragraph - black text and increased font-size */
+#para .highlight-text {
+    color: black;
+    font-size: 1.2em;
+}
+
+/* Styling for "here" text in lists without id/class on the text itself */
+.list1 span,
+.list2 span {
+    color: purple;
+    font-weight: bold;
+}
